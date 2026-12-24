@@ -521,10 +521,10 @@
         "img": "https://raw.githubusercontent.com/casuale/menu/main/img/Рыба/Сельдь.jpg",
         "name": "Сельдь",
         "description": "Норвежская сельдь домашнего посола, в растительном масле, с добавлением лаврового листа, чёрного и душистого перца",
-        "price": 105000,
+        "price": 160000,
         "mass": 300,
         "massType": "",
-        "hidden": true
+        "hidden": false
       },
       {
         "name": "Икра Горбуша (Камчатка)",
