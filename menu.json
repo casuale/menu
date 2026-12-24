@@ -105,10 +105,10 @@
         "img": "https://raw.githubusercontent.com/casuale/menu/main/img/Говядина/Говядина копчёная.jpg",
         "name": "Говядина копчёная",
         "description": "Говяжье филе копчёное на фруктовой щепе.",
-        "price": 28400,
+        "price": 31200,
         "mass": 100,
         "massType": "",
-        "hidden": true
+        "hidden": false
       },
       {
         "img": "https://raw.githubusercontent.com/casuale/menu/main/img/Говядина/Шпикачки говяжьи.jpg",
