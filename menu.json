@@ -606,7 +606,7 @@
         "price": 20400,
         "mass": 100,
         "massType": "",
-        "hidden": false
+        "hidden": true
       }
     ]
   },
