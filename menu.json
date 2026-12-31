@@ -1017,7 +1017,7 @@
         "mass": 100,
         "massType": "г",
         "img": "https://raw.githubusercontent.com/casuale/menu/main/img/хинкали-1.jpg",
-        "hidden": false
+        "hidden": true
       },
       {
         "name": "Хинкали ",
