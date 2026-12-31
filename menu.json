@@ -656,7 +656,7 @@
         "price": 55000,
         "mass": 200,
         "massType": "",
-        "hidden": false
+        "hidden": true
       },
       {
         "img": "https://raw.githubusercontent.com/casuale/menu/main/img/Нарезка/Сало с чесноком.jpg",
